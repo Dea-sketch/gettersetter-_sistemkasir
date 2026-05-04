@@ -4,9 +4,9 @@ p1 = Produk("Kopi kenangan", 25000, 10)
 p2 = Produk("Susu UHT", 18000, 5)
 p3 = Produk("Keyboard gaming", 250000, 3)
 
-p1.penjualan_perminggu = 5
-p2.penjualan_perminggu = 3
-p3.penjualan_perminggu = 2
+p1.penjualan_perminggu = 5000000
+p2.penjualan_perminggu = 3000000
+p3.penjualan_perminggu = 2000000
 
 print("Penjualan p1:", p1.penjualan_perminggu)
 print("Penjualan p2:", p2.penjualan_perminggu)
